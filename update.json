@@ -1,8 +1,8 @@
 {
-  "version": "0.2.0-beta",
-  "url": "https://github.com/neuberghero-debug/nox/releases/download/v0.2.0-beta/nox-0.2.0-beta.jar",
-  "sha256": "af36fd6d9ae65ad86c84cb013060b9e7692d9939eb62bfcb4d93e42e4b8e10c3",
+  "version": "1.0.0",
+  "url": "https://github.com/neuberghero-debug/nox/releases/download/v1.0.0/nox-1.0.0.jar",
+  "sha256": "5c38d6b05c5fc5c035e36138fdcc0323f7d426be1fac43775e1ae4e779fddae8",
   "min_client_version": "0",
-  "timestamp": 1796470591,
-  "sig": "GRkQDg9icrPQ-N_-Xpgt-NHoTty-0cAVWMiAr3f0jL0U6IP7iDlFgFfK6iSgLsMKtjssv1UQGwD5PYOyweYXCA=="
+  "timestamp": 1796475301,
+  "sig": "ywoGh1kC3xl6rCvybYM15ySA1vqgYWj0VNcW8rdFYS4iLKYVYs2_dAfgBrLj2NqvYPMIPCQzrRqW7BncMBneBA=="
 }
